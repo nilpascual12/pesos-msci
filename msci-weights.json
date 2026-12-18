@@ -1,10 +1,10 @@
 {
   "weights": {
-    "na": 0.7566,
-    "eu": 0.1603,
-    "pac": 0.0831
+    "na": 0.7609,
+    "eu": 0.158,
+    "pac": 0.0811
   },
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "source": "iShares MSCI World ETF (suma per país)",
-  "updatedAt": "2026-12-17T13:55:21Z"
+  "updatedAt": "2026-12-18T13:32:41Z"
 }
